@@ -14,12 +14,12 @@
 <body class="bg-dark text-white">
 
     <!-- Barra de Navegação -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
         <div class="container">
             <a class="navbar-brand fw-bold text-warning" href="#">
                 <i class="bi bi-shield-shaded me-2"></i>Hylian Vault
             </a>
-            
+
             <!-- Controles de Acessibilidade (Navbar) -->
             <div class="d-flex align-items-center gap-2 me-auto ms-lg-4">
                 <div class="btn-group btn-group-sm" role="group" aria-label="Controle de Fonte">
@@ -32,69 +32,77 @@
                 </button>
             </div>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-lg-center gap-2">
+                <ul class="navbar-nav align-items-lg-center gap-2 mt-3 mt-lg-0">
                     <li class="nav-item">
-                        <button class="btn btn-outline-warning btn-sm w-100" data-bs-toggle="modal" data-bs-target="#loginModal">
-                            <i class="bi bi-person-circle me-1"></i> Entrar
-                        </button>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-warning btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                <i class="bi bi-box-arrow-in-right me-1"></i> Entrar
+                            </button>
+                            <button class="btn btn-warning btn-sm text-dark fw-bold" data-bs-toggle="modal" data-bs-target="#registerModal">
+                                <i class="bi bi-person-plus-fill me-1"></i> Cadastrar
+                            </button>
+                        </div>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Carrossel de Destaques (Parte E) -->
-    <header class="container my-4">
-        <div id="hylianCarousel" class="carousel slide shadow rounded overflow-hidden border border-secondary" data-bs-ride="carousel">
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            </div>
-            <div class="carousel-inner">
-                <div class="carousel-item active bg-black text-center py-5">
-                    <div class="py-4 text-warning">
-                        <i class="bi bi-sword display-1"></i>
-                    </div>
-                    <div class="container px-5 pb-4">
-                        <h3 class="fw-bold text-warning">Master Sword</h3>
-                        <p class="text-light">A espada lendária que bane a escuridão. Conheça as especificações de contraste e raridade máxima.</p>
-                    </div>
-                </div>
-                <div class="carousel-item bg-black text-center py-5">
-                    <div class="py-4 text-info">
-                        <i class="bi bi-shield-fill display-1"></i>
-                    </div>
-                    <div class="container px-5 pb-4">
-                        <h3 class="fw-bold text-info">Hylian Shield</h3>
-                        <p class="text-light">Proteção intransponível testada sob as rigorosas normas de acessibilidade visual WCAG AAA.</p>
-                    </div>
-                </div>
-                <div class="carousel-item bg-black text-center py-5">
-                    <div class="py-4 text-danger">
-                        <i class="bi bi-heart-fill display-1"></i>
-                    </div>
-                    <div class="container px-5 pb-4">
-                        <h3 class="fw-bold text-danger">Fada Engarrafada</h3>
-                        <p class="text-light">Item místico de suporte para emergências no inventário. Navegação otimizada para leitores de tela.</p>
-                    </div>
-                </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#hylianCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Anterior</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#hylianCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Próximo</span>
-            </button>
+<!-- Carrossel de Destaques -->
+<header class="container my-4">
+    <div id="hylianCarousel" class="carousel slide shadow rounded overflow-hidden border border-secondary" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#hylianCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
-    </header>
+        <div class="carousel-inner">
+            <div class="carousel-item active bg-black text-center py-5">
+                <div class="carousel-item-img-box mb-3">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6436/6436195.png" alt="Master Sword"
+                         onerror="this.parentElement.outerHTML='<div class=&quot;py-4 text-warning&quot;><i class=&quot;bi bi-sword display-1&quot;></i></div>'">
+                </div>
+                <div class="container px-5 pb-3">
+                    <h3 class="fw-bold text-warning">Master Sword</h3>
+                    <p class="text-light">A espada lendária que bane a escuridão.</p>
+                </div>
+            </div>
+            <div class="carousel-item bg-black text-center py-5">
+                <div class="carousel-item-img-box mb-3">
+                    <img src="https://as1.ftcdn.net/jpg/12/16/93/10/1000_F_1216931068_PbUYHGVDcbxTOCWV1WRlXx1Lh83qqIUx.jpg" alt="Hylian Shield"
+                         onerror="this.parentElement.outerHTML='<div class=&quot;py-4 text-info&quot;><i class=&quot;bi bi-shield-fill display-1&quot;></i></div>'">
+                </div>
+                <div class="container px-5 pb-3">
+                    <h3 class="fw-bold text-info">Hylian Shield</h3>
+                    <p class="text-light">Um escudo tradicional forjado com metal sagrado de altíssima resistência.</p>
+                </div>
+            </div>
+            <div class="carousel-item bg-black text-center py-5">
+                <div class="carousel-item-img-box mb-3">
+                    <img src="https://i.ytimg.com/vi/UP_DyXC7jD4/maxresdefault.jpg" alt="Fada Engarrafada"
+                         onerror="this.parentElement.outerHTML='<div class=&quot;py-4 text-danger&quot;><i class=&quot;bi bi-heart-fill display-1&quot;></i></div>'">
+                </div>
+                <div class="container px-5 pb-3">
+                    <h3 class="fw-bold text-danger">Fada Engarrafada</h3>
+                    <p class="text-light">Espírito luminoso que acompanha e protege o portador em momentos fatais.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#hylianCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#hylianCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+</header>
 
     <!-- Conteúdo Principal / Catálogo -->
     <main class="container my-5">
@@ -107,11 +115,11 @@
         <div class="row mb-4">
             <div class="col-12 d-flex justify-content-center flex-wrap gap-2">
                 <div class="btn-group" role="group" aria-label="Filtro de Categorias">
-                    <button type="button" class="btn btn-primary active">Todos</button>
-                    <button type="button" class="btn btn-outline-secondary">Armas</button>
-                    <button type="button" class="btn btn-outline-secondary">Escudos</button>
-                    <button type="button" class="btn btn-outline-secondary">Poções</button>
-                    <button type="button" class="btn btn-outline-secondary">Relíquias</button>
+                    <button type="button" class="btn btn-primary active category-btn">Todos</button>
+                    <button type="button" class="btn category-btn">Armas</button>
+                    <button type="button" class="btn category-btn">Escudos</button>
+                    <button type="button" class="btn category-btn">Poções</button>
+                    <button type="button" class="btn category-btn">Relíquias</button>
                 </div>
             </div>
         </div>
@@ -169,6 +177,44 @@
                             <input type="password" class="form-control bg-black text-white border-secondary" id="loginPassword" placeholder="••••••••">
                         </div>
                         <button type="submit" class="btn btn-warning w-100 fw-bold text-dark mt-2">Entrar no Cofre</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Cadastro -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title" id="registerModalLabel">
+                        <i class="bi bi-person-plus-fill text-warning me-2"></i>Criar Conta no Hylian Vault
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="register-form">
+                        <div class="mb-3 text-start">
+                            <label for="reg-username" class="form-label">Nome de Aventureiro</label>
+                            <input type="text" class="form-control bg-black text-white border-secondary" id="reg-username" placeholder="Ex: Link de Hyrule" required>
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label for="reg-email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control bg-black text-white border-secondary" id="reg-email" placeholder="aventureiro@hyrule.com" required>
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label for="reg-password" class="form-label">Senha</label>
+                            <input type="password" class="form-control bg-black text-white border-secondary" id="reg-password" placeholder="Mínimo 6 caracteres" minlength="6" required>
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label for="reg-confirm-password" class="form-label">Confirmar Senha</label>
+                            <input type="password" class="form-control bg-black text-white border-secondary" id="reg-confirm-password" placeholder="Repita a senha" minlength="6" required>
+                        </div>
+                        <div id="register-feedback" class="alert d-none small py-2" role="alert"></div>
+                        <button type="submit" class="btn btn-warning text-dark fw-bold w-100">
+                            Concluir Cadastro
+                        </button>
                     </form>
                 </div>
             </div>

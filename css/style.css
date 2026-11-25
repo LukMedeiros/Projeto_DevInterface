@@ -42,12 +42,12 @@ body.light-mode {
 
 body.light-mode .card {
     background-color: #ffffff !important;
-    color: #212529 !important;
+    color: #91A4B7 !important;
     border-color: #dee2e6 !important;
 }
 
 body.light-mode .card .text-secondary {
-    color: #6c757d !important;
+    color: #BACDDE !important;
 }
 
 /* Torna as setas do carrossel sempre visíveis e destacadas */
@@ -57,4 +57,111 @@ body.light-mode .card .text-secondary {
     border-radius: 50%;
     padding: 20px;
     filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Descrição dos cards mais clara no tema escuro */
+.item-card .item-desc {
+    color: #d1d5db; /* Cinza claro bem legível */
+}
+
+/* Mantém o contraste adequado quando o modo claro estiver ativo */
+body.light-mode .item-card .item-desc {
+    color: #4b5563;
+}
+
+/* Padronização das imagens dos itens nos cards e no modal */
+.item-img-box {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 6px;
+}
+
+.item-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.modal-item-img-box {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 193, 7, 0.35);
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 8px;
+}
+
+.modal-item-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Imagens em destaque no carrossel */
+.carousel-item-img-box {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 8px;
+}
+
+.carousel-item-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Botões de categoria não selecionados mais claros e visíveis */
+.category-btn {
+    color: #e5e7eb;
+    border-color: #6b7280;
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.category-btn:hover {
+    color: #ffffff;
+    border-color: #f59e0b;
+    background-color: rgba(245, 158, 11, 0.12);
+}
+
+/* Mantém o botão selecionado bem destacado */
+.category-btn.active,
+.category-btn.btn-primary {
+    color: #ffffff;
+}
+
+/* Logo da marca na Navbar */
+.brand-logo-img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.navbar-brand:hover .brand-logo-img {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.5));
 }
